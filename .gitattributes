@@ -1,1 +1,2 @@
 * text=auto eol=lf
+open_commerce/common/**/*.txt -text

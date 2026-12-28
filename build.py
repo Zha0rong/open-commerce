@@ -11,8 +11,8 @@ src = Path(__file__).resolve().parent
 if json.loads((game.parent / 'launcher/launcher-settings.json').read_text(encoding='utf-8-sig'))['rawVersion'] != '1.21.2':
     parser.error('This build targets CK3 1.21.2 only.')
 name = 'open_commerce'
-desc = (src / 'descriptor.mod').read_bytes()
-files = {name + '.mod': desc + b'path="mod/open_commerce"\n', name + '/descriptor.mod': desc, name + '/common/defines/zz_oc_trade.txt': (src / 'zz_oc_trade.txt').read_bytes()}
+desc = (src / name / 'descriptor.mod').read_bytes()
+files = {name + '.mod': desc + b'path="mod/open_commerce"\n', name + '/descriptor.mod': desc, name + '/common/defines/zz_oc_trade.txt': (src / name / 'common/defines/zz_oc_trade.txt').read_bytes()}
 
 def add(f, s):
     assert s.count('{') == s.count('}')
