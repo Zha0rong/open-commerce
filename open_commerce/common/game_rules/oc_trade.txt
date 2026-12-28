@@ -1,0 +1,7 @@
+﻿oc_trade = {
+    categories = { tweaks }
+    default = oc_trade_players
+    oc_trade_players = {
+        apply_modifier = player:oc_extensive_trade
+    }
+}

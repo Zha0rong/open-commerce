@@ -1,9 +1,0 @@
-NTrade = {
-    BASE_MAX_TRADE_ROUTES = 10
-    BASE_MAX_TRADE_ROUTE_LENGTH = 50
-    BASE_MAX_TRADE_MARKETS_ON_ROUTE = 10
-    BASE_MAX_TRADE_GOODS_ON_ROUTE = 5
-    BASE_TRADE_CAPACITY = 150
-    # Vanilla distribution allowance +9 for dukes and higher.
-    MAX_DISTRIBUTION_ROUTES_PER_TIER = { 0 0 0 10 11 12 13 }
-}

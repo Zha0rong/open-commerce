@@ -1,0 +1,7 @@
+﻿oc_extensive_trade = {
+    max_trade_routes = 9
+    trade_route_length_add = 40
+    max_trade_markets_on_route = 7
+    max_trade_goods_on_route = 4
+    trade_capacity_add = 115
+}

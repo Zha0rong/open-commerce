@@ -12,7 +12,11 @@ if json.loads((game.parent / 'launcher/launcher-settings.json').read_text(encodi
     parser.error('This build targets CK3 1.21.2 only.')
 name = 'open_commerce'
 desc = (src / name / 'descriptor.mod').read_bytes()
-files = {name + '.mod': desc + b'path="mod/open_commerce"\n', name + '/descriptor.mod': desc, name + '/common/defines/zz_oc_trade.txt': (src / name / 'common/defines/zz_oc_trade.txt').read_bytes()}
+files = {name + '.mod': desc + b'path="mod/open_commerce"\n', name + '/descriptor.mod': desc}
+for folder in ('common/game_rules', 'common/modifiers', 'localization'):
+    for asset in sorted((src / name / folder).rglob('*')):
+        if asset.is_file():
+            files[asset.relative_to(src).as_posix()] = asset.read_bytes()
 
 files[name + '/thumbnail.png'] = (src / name / 'thumbnail.png').read_bytes()
 
@@ -49,8 +53,8 @@ s = read(f)
 t = re.sub('(?ms)(^gdp_republic_(?:expand_)?great_plaza\\w* = \\{.*?^\\})', lambda m: m[0].replace('gdp_is_assembly_head_trigger = yes', 'is_landed = yes'), s)
 assert t.count('gdp_is_assembly_head_trigger = yes') == 1 and t.count('is_landed = yes') - s.count('is_landed = yes') == 15
 add(f, t)
-assert len(files) == 10
-out = src / 'Open-Commerce-v0.6.zip'
+assert len(files) == 20
+out = src / 'Open-Commerce-v0.7.zip'
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as archive:
     for (path, body) in files.items():
         archive.writestr(path, body)

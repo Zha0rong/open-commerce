@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ rule_oc_trade: "开放贸易"
+ setting_oc_trade_players: "玩家贸易加成"
+ setting_oc_trade_players_desc: "玩家额外获得9条路线、40点路线长度、7个市场、4种商品和115点贸易容量。AI使用原版上限。"
+ oc_extensive_trade: "开放贸易"

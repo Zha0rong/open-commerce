@@ -4,7 +4,11 @@
 
 A Crusader Kings III mod for **1.21.2 Florin**. Feudal rulers can run profit routes alongside distribution routes. All government types gain trade post permission, and landed rulers can undertake Great Plaza projects where local and DLC requirements allow.
 
-## Trade limits in v0.6.0
+## Performance update in v0.7.0
+
+Only human players get the expanded trade limits. AI rulers keep vanilla base limits and their normal bonuses, including when playing feudal governments. This reduces the number of routes CK3 needs to simulate. Existing saves may retain routes created under v0.6. Start a fresh campaign to see the full effect.
+
+## Player trade limits
 
 | Setting | Base value |
 | --- | ---: |
@@ -15,4 +19,4 @@ A Crusader Kings III mod for **1.21.2 Florin**. Feudal rulers can run profit rou
 | Trade capacity | 150 |
 | Distribution routes for dukes, kings, emperors and hegemons | 10, 11, 12, 13 |
 
-These fixed settings apply to players and AI. Vanilla AI planning limits still restrict how far the AI searches. Existing bonuses can change your actual limits. Purchase and sale price modifiers, residences and succession are unchanged. There is no preset menu.
+The player bonus applies automatically. Other bonuses can change these limits. Buying and selling prices, residences and succession are unchanged.

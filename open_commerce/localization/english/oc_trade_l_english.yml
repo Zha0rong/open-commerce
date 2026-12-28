@@ -1,0 +1,5 @@
+﻿l_english:
+ rule_oc_trade: "Open Commerce"
+ setting_oc_trade_players: "Player trade bonuses"
+ setting_oc_trade_players_desc: "Players gain 9 routes, 40 route length, 7 markets, 4 goods types and 115 capacity. AI rulers use standard limits."
+ oc_extensive_trade: "Open Commerce"
