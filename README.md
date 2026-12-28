@@ -1,5 +1,7 @@
 # Open Commerce
 
+[![Open Commerce on Steam Workshop](open_commerce/thumbnail.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=3864879301)
+
 A Crusader Kings III mod for **1.21.2 Florin**. Feudal rulers can run profit routes alongside distribution routes. All government types gain trade post permission, and landed rulers can undertake Great Plaza projects where local and DLC requirements allow.
 
 ## Trade limits in v0.6.0
