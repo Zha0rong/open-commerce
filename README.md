@@ -4,6 +4,10 @@
 
 A Crusader Kings III mod for **1.21.2 Florin**. Feudal and standard Administrative rulers can run profit routes alongside distribution routes. All government types gain trade post permission, and landed rulers can undertake Great Plaza projects where local and DLC requirements allow.
 
+## Administrative Great Plaza access in v0.7.2
+
+Landed rulers with the standard Administrative government bypass the republic tier law check when founding, expanding or adding buildings to a Great Plaza. Capital, district, DLC and project requirements still apply. If another mod changes Great Districts, place Open Commerce after it in the active playset.
+
 ## Administrative trade in v0.7.1
 
 Standard Administrative rulers can now create profit routes alongside distribution routes. Normal rank requirements still apply. Japanese and Steppe Administrative governments are unchanged.

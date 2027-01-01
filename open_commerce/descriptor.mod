@@ -1,5 +1,5 @@
 name="Open Commerce"
-version="0.7.1"
+version="0.7.2"
 supported_version="1.21.2"
 tags={ "Gameplay" "Economy" }
 picture="thumbnail.png"

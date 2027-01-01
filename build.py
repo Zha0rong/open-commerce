@@ -58,11 +58,26 @@ assert b.count('government_has_flag = government_is_republic') == 1
 add(f, a + 'republic_great_plaza_district = {' + b.replace('government_has_flag = government_is_republic', 'always = yes'))
 f = game / 'common/great_projects/types/00_republic_projects.txt'
 s = read(f)
-t = re.sub('(?ms)(^gdp_republic_(?:expand_)?great_plaza\\w* = \\{.*?^\\})', lambda m: m[0].replace('gdp_is_assembly_head_trigger = yes', 'is_landed = yes'), s)
-assert t.count('gdp_is_assembly_head_trigger = yes') == 1 and t.count('is_landed = yes') - s.count('is_landed = yes') == 15
+def plaza_project(match):
+    project = match[0]
+    head = 'gdp_is_assembly_head_trigger = yes'
+    law = 'NOT = { has_realm_law = republic_tier_county }'
+    assert project.count(head) == project.count(law) == 1
+    # Administrative rulers do not progress through republican tier laws.
+    gate = ('OR = {\n'
+            '\t\t\t\tgovernment_has_flag = government_is_administrative\n'
+            '\t\t\t\t' + law + '\n'
+            '\t\t\t}')
+    if '\r\n' in project:
+        gate = gate.replace('\n', '\r\n')
+    return project.replace(head, 'is_landed = yes').replace(law + ' # I.e. you have the duchy law or higher', gate)
+
+t, count = re.subn(r'(?ms)^gdp_republic_(?:expand_)?great_plaza\w* = \{.*?^\}', plaza_project, s)
+assert count == 15 and t.count('gdp_is_assembly_head_trigger = yes') == 1
+assert t.count('government_has_flag = government_is_administrative') - s.count('government_has_flag = government_is_administrative') == count
 add(f, t)
 assert len(files) == 20
-out = src / 'Open-Commerce-v0.7.1.zip'
+out = src / 'Open-Commerce-v0.7.2.zip'
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as archive:
     for (path, body) in files.items():
         archive.writestr(path, body)

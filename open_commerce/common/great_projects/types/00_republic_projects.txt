@@ -494,7 +494,10 @@ gdp_republic_great_plaza_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		NOT = {
 			custom_tooltip = {
@@ -902,7 +905,10 @@ gdp_republic_expand_great_plaza_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -1235,7 +1241,10 @@ gdp_republic_great_plaza_loggia_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -2069,7 +2078,10 @@ gdp_republic_great_plaza_statute_hall_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -2927,7 +2939,10 @@ gdp_republic_great_plaza_council_chamber_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -3768,7 +3783,10 @@ gdp_republic_great_plaza_debt_office_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -4561,7 +4579,10 @@ gdp_republic_great_plaza_civic_hospital_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -5362,7 +5383,10 @@ gdp_republic_great_plaza_weigh_house_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -6150,7 +6174,10 @@ gdp_republic_great_plaza_clock_tower_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -6934,7 +6961,10 @@ gdp_republic_great_plaza_civic_ward_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -7746,7 +7776,10 @@ gdp_republic_great_plaza_league_chapter_house_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -8528,7 +8561,10 @@ gdp_republic_great_plaza_podesta_residence_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -9329,7 +9365,10 @@ gdp_republic_great_plaza_fountain_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -10132,7 +10171,10 @@ gdp_republic_great_plaza_saint_sanctuary_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
@@ -10934,7 +10976,10 @@ gdp_republic_great_plaza_basilica_project = {
 	can_start_planning = {
 		custom_tooltip = {
 			text = can_start_great_plaza_project_has_law_desc
-			NOT = { has_realm_law = republic_tier_county } # I.e. you have the duchy law or higher
+			OR = {
+				government_has_flag = government_is_administrative
+				NOT = { has_realm_law = republic_tier_county }
+			}
 		}
 		# No other Great Plaza projects can be ongoing
 		custom_tooltip = {
