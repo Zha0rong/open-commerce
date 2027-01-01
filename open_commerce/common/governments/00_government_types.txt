@@ -606,6 +606,8 @@ administrative_government = {
 		treasury_vassal_development = yes
 		replace_gold_cost_by_treasury = yes
 		allow_accolades = yes
+		distribution_trade_routes = yes
+		profit_trade_routes = yes
 	}
 
 	house_power = {

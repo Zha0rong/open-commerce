@@ -34,9 +34,17 @@ def rule(m):
 for f in [*(game / 'common/governments').glob('*.txt'), game / 'common/title_types/00_title_types.txt']:
     s = read(f)
     if f.name == '00_government_types.txt':
-        key = '\t\tdistribution_trade_routes = yes\n'
-        assert key in s.split('republic_government =')[0]
-        s = s.replace(key, key + '\t\tprofit_trade_routes = yes\n', 1)
+        for gov in ('feudal_government', 'administrative_government'):
+            pattern = rf'(?m)(^{gov} = \{{[^\n]*\n\tgovernment_rules = \{{\n)(.*?)(^\t\}})'
+            def enable_routes(match):
+                rules = match[2]
+                for mode in ('distribution_trade_routes', 'profit_trade_routes'):
+                    if mode not in rules:
+                        rules += f'\t\t{mode} = yes\n'
+                    assert rules.count(mode + ' = yes') == 1
+                return match[1] + rules + match[3]
+            s, count = re.subn(pattern, enable_routes, s, flags=re.S)
+            assert count == 1, gov
     t = re.sub('(?m)^[ \\t]*(government_rules|flags|title_type_\\w+) = \\{[^}]*\\}', rule, s)
     if 'title_types' in f.name:
         assert t.count('trade_post = yes') == 11
@@ -54,7 +62,7 @@ t = re.sub('(?ms)(^gdp_republic_(?:expand_)?great_plaza\\w* = \\{.*?^\\})', lamb
 assert t.count('gdp_is_assembly_head_trigger = yes') == 1 and t.count('is_landed = yes') - s.count('is_landed = yes') == 15
 add(f, t)
 assert len(files) == 20
-out = src / 'Open-Commerce-v0.7.zip'
+out = src / 'Open-Commerce-v0.7.1.zip'
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as archive:
     for (path, body) in files.items():
         archive.writestr(path, body)
